@@ -71,6 +71,7 @@
 ## 구성
 
 - `index.html`, `NN_*.html`, `practice/index.html` — 페이지 (외부 라이브러리 없음, 글꼴만 외부 요청, 브라우저 저장소 사용 안 함)
+- 부록: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.html) — 휘어짐을 모두 더하면 — 가우스–보네와 오일러 지표
 - `assets/` — 공용 스타일(`lab.css`), 캐릭터·용어·퀴즈·대결(`lab.js`), 그림 실험(`widgets.js`), 실전 연습장(`practice.js`), 캐릭터 그림(`sprites.js`), 지식 색인·꾸러미(`js/kgx.js`)
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 원자료 인포그래픽 20장(사용자 제공), `img/og/` — 공유 미리보기
@@ -145,6 +146,7 @@ This series is available in the original Korean and in six translated editions.
 ## Structure
 
 - `index.html`, `NN_*.html`, `practice/index.html` — pages (no external libraries; only fonts are loaded externally; no browser storage used)
+- Appendix: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.en.html) — Adding up all the curvature — Gauss–Bonnet and the Euler characteristic
 - `assets/` — shared styles (`lab.css`), characters, terms, quizzes, and showdowns (`lab.js`), figure experiments (`widgets.js`), the practice workshop (`practice.js`), character sprites (`sprites.js`), and the knowledge index and bundle (`js/kgx.js`)
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 20 source infographics (supplied by the user); `img/og/` — share previews
@@ -219,6 +221,7 @@ Character art uses the lab character pack (adminmrobo/fruitfly-lab-expressions) 
 ## 结构
 
 - `index.html`、`NN_*.html`、`practice/index.html` — 页面（无外部库，仅字体为外部请求，不使用浏览器存储）
+- 附录: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.zh.html) — 把弯曲全部加起来 — 高斯–博内与欧拉示性数
 - `assets/` — 公共样式（`lab.css`）、角色·术语·测验·对决（`lab.js`）、图形实验（`widgets.js`）、实战练习场（`practice.js`）、角色图（`sprites.js`）、知识索引·合集（`js/kgx.js`）
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 原始资料信息图 20 张（由用户提供），`img/og/` — 分享预览图
@@ -293,6 +296,7 @@ Character art uses the lab character pack (adminmrobo/fruitfly-lab-expressions) 
 ## 構成
 
 - `index.html`、`NN_*.html`、`practice/index.html` — ページ（外部ライブラリなし、フォントだけ外部リクエスト、ブラウザの保存領域は未使用）
+- 付録: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.ja.html) — 曲がりを全部足すと — ガウス–ボネとオイラー標数
 - `assets/` — 共通スタイル（`lab.css`）、キャラクター・用語・クイズ・対決（`lab.js`）、図の実験（`widgets.js`）、実戦練習帳（`practice.js`）、キャラクター絵（`sprites.js`）、知識索引・まとめ（`js/kgx.js`）
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 原資料インフォグラフィック20枚（ユーザー提供）、`img/og/` — 共有用プレビュー
@@ -367,6 +371,7 @@ Bu seriya koreys asl nusxasi va 6 ta tarjima tilida koʻrish mumkin.
 ## Tuzilishi
 
 - `index.html`, `NN_*.html`, `practice/index.html` — sahifalar (tashqi kutubxona yoʻq, faqat shrift tashqaridan yuklanadi, brauzer xotirasi ishlatilmaydi)
+- Ilova: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.uz.html) — Barcha egrilikni qoʻshsak — Gauss–Bonne va Eyler xarakteristikasi
 - `assets/` — ulashilgan uslub (`lab.css`), qahramonlar, atamalar, viktorina va bellashuv (`lab.js`), rasm tajribalari (`widgets.js`), amaliy mashq maydoni (`practice.js`), qahramon rasmlari (`sprites.js`), bilimlar indeksi va toʻplam (`js/kgx.js`)
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — manba infografikalar, 20 ta (foydalanuvchi taqdim etgan), `img/og/` — ulashish uchun oldindan koʻrinish
@@ -441,6 +446,7 @@ Qahramon rasmlari tadqiqot laboratoriyasining qahramonlar toʻplamidan (adminmro
 ## Состав
 
 - `index.html`, `NN_*.html`, `practice/index.html` — страницы (без внешних библиотек, внешние запросы только для шрифтов, без хранилища браузера)
+- Приложение: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.ru.html) — Если сложить всю кривизну — Гаусс–Бонне и эйлерова характеристика
 - `assets/` — общий стиль (`lab.css`), персонажи, термины, викторины и поединки (`lab.js`), опыты с рисунками (`widgets.js`), площадка для практики (`practice.js`), рисунки персонажей (`sprites.js`), указатель знаний и пакет (`js/kgx.js`)
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 20 исходных инфографик (предоставлены пользователем), `img/og/` — превью для публикации
@@ -515,6 +521,7 @@ Loạt bài này có bản gốc tiếng Hàn và 6 bản dịch.
 ## Cấu trúc
 
 - `index.html`, `NN_*.html`, `practice/index.html` — các trang (không có thư viện bên ngoài, chỉ tải phông chữ từ ngoài, không dùng bộ nhớ trình duyệt)
+- Phụ lục: [appendix_gauss_bonnet.html](https://adminmrobo.github.io/topology_ai_lab/appendix_gauss_bonnet.vi.html) — Cộng hết độ cong — Gauss–Bonnet và đặc trưng Euler
 - `assets/` — shared styles (`lab.css`), characters, terms, quizzes, and battles (`lab.js`), figure experiments (`widgets.js`), hands-on practice room (`practice.js`), character drawings (`sprites.js`), knowledge index and bundles (`js/kgx.js`)
 - `content/` — 장별 내용 데이터, `tools/build.py` — 조립 스크립트 (`python3 tools/build.py --sprites <캐릭터 팩 폴더>`)
 - `img/source/` — 20 source infographics (provided by the user), `img/og/` — share previews
